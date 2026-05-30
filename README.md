@@ -1,66 +1,65 @@
-Procedural Catan Board Generator
+# Procedural Catan Board Generator
 
-A Python project that generates playable Settlers of Catan boards and visualizes them using Matplotlib.
+A Python project that generates and visualizes playable Settlers of Catan boards.
 
-I built this project to explore procedural generation, hex-grid coordinate systems, and board-game balancing algorithms. The current version creates complete Catan boards with the standard resource distribution, number tokens, ocean tiles, and ports.
+Unlike many online Catan generators that rely entirely on random placement, this project aims to create boards that are both random and balanced. The long-term goal is to apply fairness constraints and board evaluation metrics to reduce unbalanced resource distribution and overly strong starting positions.
 
-Features
+## Features
 
-* Generates the standard 19-tile Catan board layout
-* Uses the official resource distribution:
-    * 4 Wood
-    * 4 Sheep
-    * 4 Wheat
-    * 3 Brick
-    * 3 Ore
-    * 1 Desert
-* Assigns number tokens while skipping the desert
-* Renders ocean tiles and ports around the board
-* Visualizes the board using Matplotlib
-* Uses cube-coordinate hex grids for board generation
+- Generates the standard 19-tile Catan board layout
+- Uses the official resource distribution:
+  - 4 Wood
+  - 4 Sheep
+  - 4 Wheat
+  - 3 Brick
+  - 3 Ore
+  - 1 Desert
+- Assigns number tokens while skipping the desert tile
+- Renders ocean tiles and ports
+- Uses cube-coordinate hex grids for board generation
+- Visualizes the board with Matplotlib
 
-Example Output
+## Example Output
 
-(Add a screenshot here once available.)
+Add a screenshot here.
 
-Tech Stack
+## Tech Stack
 
-* Python
-* NumPy
-* Matplotlib
+- Python
+- NumPy
+- Matplotlib
 
-Running the Project
+## Running the Project
 
 Clone the repository:
 
-git clone https://github.com/AlYousif-dev/Catan_Board_generator-4-player-
-cd catan-generator
+bash git clone https://github.com/AlYousif-dev/Catan_Board_generator-4-player-.git cd Catan_Board_generator-4-player- 
 
 Install dependencies:
-pip install -r requirements.txt
+
+bash pip install -r requirements.txt 
 
 Run the generator:
-python Catan_board_generator.py
 
-Why I Built This
+bash python Catan_board_generator.py 
 
-Many online Catan generators rely on pure randomness, which can produce boards with unfair resource distribution or overly strong starting positions.
+## Why I Built This
 
-I wanted to build a generator that keeps the randomness of Catan while introducing rules and filters that create more balanced and competitive games.
+Many online Catan generators focus only on randomness. While this produces valid boards, it can also create games with heavily clustered resources, adjacent high-probability number tokens, or other layouts that feel unfair.
 
-The current version focuses on board generation and visualization. Future versions will add fairness constraints and board-quality evaluation.
+I built this project to explore procedural generation while creating a tool that can generate more balanced and competitive Catan boards through configurable fairness rules.
 
-Future Improvements
+## Roadmap
 
-* Prevent adjacent 6 and 8 number tokens
-* Reduce excessive resource clustering
-* Add board fairness scoring
-* Generate boards using configurable balancing rules
-* Export boards as images
-* Support Catan expansions
+- Prevent adjacent 6 and 8 number tokens
+- Reduce excessive resource clustering
+- Add board fairness scoring
+- Support configurable balancing rules
+- Export generated boards as images
+- Support Catan expansions
 
-Project Status
+## Project Status
 
-Current version: MVP
+Current Status: MVP Complete
 
-The foundation for board generation and rendering is complete. Development is now focused on implementing balancing algorithms that make generated boards fairer than a purely random layout.__pycache__/ # Catan_Board_generator-4-player-
+The board generation and rendering systems are functional. Future development will focus on implementing balancing algorithms and fairness filters to improve board quality beyond pure random generation.
