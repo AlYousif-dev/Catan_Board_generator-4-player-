@@ -33,7 +33,7 @@ Running the Project
 
 Clone the repository:
 
-git clone [https://github.com/YOUR_USERNAME/catan-generator.git](https://github.com/AlYousif-dev/Catan_Board_generator-4-player-)
+git clone https://github.com/AlYousif-dev/Catan_Board_generator-4-player-
 cd catan-generator
 
 Install dependencies:
